@@ -1,0 +1,7 @@
+fastapi
+pydantic
+joblib
+pandas
+pytest
+httpx
+uvicorn
